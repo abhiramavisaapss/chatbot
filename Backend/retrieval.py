@@ -1,3 +1,4 @@
+import os
 import json
 import faiss
 import numpy as np
@@ -5,6 +6,13 @@ import numpy as np
 from sentence_transformers import SentenceTransformer
 
 from query_expansion import expand_query
+
+
+# ============================================
+# BASE DIRECTORY
+# ============================================
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 # ============================================
@@ -23,7 +31,7 @@ print("Embedding model loaded!")
 # ============================================
 
 with open(
-    "../Chunks/chunks.json",
+    os.path.join(BASE_DIR, "Chunks", "chunks.json"),
     "r",
     encoding="utf-8"
 ) as file:
@@ -38,7 +46,7 @@ print("Chunks loaded!")
 # ============================================
 
 index = faiss.read_index(
-    "../embeddings/faiss_index.index"
+    os.path.join(BASE_DIR, "embeddings", "faiss_index.index")
 )
 
 print("FAISS index loaded!")
