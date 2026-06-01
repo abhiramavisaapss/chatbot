@@ -1,0 +1,356 @@
+[
+    {
+        "section_id": "sec_001",
+        "section_title": "About JamNights",
+        "content_id": "cnt_001",
+        "chunk_text": "Introduction to JamNights\n\nJamNights is a live musical jamming experience created for people who enjoy music, singing, and emotional connection through artistic expression. The concept behind JamNights is based on the belief that music acts as therapy. Unlike traditional concerts where audiences only watch performers, JamNights encourages attendees to actively participate by singing along with live musicians, vibing with performances, expressing emotions freely, and enjoying a safe and welcoming environment. The event focuses on building a supportive community of music lovers who can connect with others, relax, and enjoy music without judgment.\n\n",
+        "metadata": {
+            "page_number": "1",
+            "topic": "Event Introduction",
+            "subtopic": "Brand Philosophy"
+        },
+        "semantic_tags": [
+            "music_therapy",
+            "community_event",
+            "interactive_music",
+            "emotional_expression"
+        ]
+    },
+    {
+        "section_id": "sec_002",
+        "section_title": "Event Details",
+        "content_id": "cnt_002",
+        "chunk_text": "JamNights Rooftop Musical Jamming Session\n\nThe event is officially named 'JamNights \u2013 Rooftop Musical Jamming Session'. It is scheduled for 23rd May 2026 starting from 6:00 PM onwards. Guests are advised to arrive at least 30 minutes early for smooth check-in and seating arrangements. The venue is Baatkhaana located in Miyapur, Hyderabad, offering a cozy and energetic atmosphere suitable for live acoustic music, open singing sessions, and community gatherings.\n\n",
+        "metadata": {
+            "page_number": "1",
+            "topic": "Event Logistics",
+            "subtopic": "Venue and Schedule"
+        },
+        "semantic_tags": [
+            "event_schedule",
+            "venue_information",
+            "live_music"
+        ]
+    },
+    {
+        "section_id": "sec_002",
+        "section_title": "Event Details",
+        "content_id": "cnt_003",
+        "chunk_text": "Ticket Pricing\n\nEach entry ticket for the JamNights event costs \u20b9299 per person. The pricing is designed to provide affordable access to a community-driven musical experience while supporting live performers and event operations.\n\nPossible Questions:\n- What is the ticket price?\n- How much is the ticket?\n- Entry fee?\n- Ticket cost?\n- How much should I pay?\n- Price per person?\n- How much for one ticket?\n- What is the pass amount?\n",
+        "metadata": {
+            "page_number": "1",
+            "topic": "Ticketing",
+            "subtopic": "Pricing"
+        },
+        "semantic_tags": [
+            "ticket_price",
+            "pricing",
+            "entry_fee"
+        ]
+    },
+    {
+        "section_id": "sec_002",
+        "section_title": "Event Details",
+        "content_id": "cnt_004",
+        "chunk_text": "Theme and Experience\n\nJamNights is designed as a community-based music therapy and sing-along experience where participants can sing along with live performers, enjoy acoustic and unplugged music, meet fellow music lovers, relax emotionally, and express themselves freely through music in a positive and stress-free environment.\n\n",
+        "metadata": {
+            "page_number": "1",
+            "topic": "Event Experience",
+            "subtopic": "Community Participation"
+        },
+        "semantic_tags": [
+            "event_theme",
+            "community_experience",
+            "acoustic_music",
+            "music_therapy"
+        ]
+    },
+    {
+        "section_id": "sec_003",
+        "section_title": "Contact and Social Information",
+        "content_id": "cnt_005",
+        "chunk_text": "Official Communication Channels\n\nJamNights maintains official communication channels for event updates, collaborations, refunds, and customer support. The official Instagram handle is @jam.nights. Users can contact the team via email at jamnights23@gmail.com for ticket issues or event-related queries. Phone support is available at +91 9063925506.\n\n",
+        "metadata": {
+            "page_number": "1",
+            "topic": "Support",
+            "subtopic": "Contact Information"
+        },
+        "semantic_tags": [
+            "customer_support",
+            "social_media",
+            "contact_details"
+        ]
+    },
+    {
+        "section_id": "sec_004",
+        "section_title": "Ticket Booking and Validation",
+        "content_id": "cnt_006",
+        "chunk_text": "Account Creation Requirement\n\nUsers are required to create an account on the JamNights website before booking tickets. Account creation helps users securely store booked tickets, access booking history, download tickets anytime, receive event updates, and experience faster entry verification at the venue. Every ticket is digitally linked to the user\u2019s registered account.\n\n",
+        "metadata": {
+            "page_number": "2",
+            "topic": "Ticket Booking",
+            "subtopic": "User Accounts"
+        },
+        "semantic_tags": [
+            "user_registration",
+            "digital_ticketing",
+            "event_access"
+        ]
+    },
+    {
+        "section_id": "sec_004",
+        "section_title": "Ticket Booking and Validation",
+        "content_id": "cnt_007",
+        "chunk_text": "Ticket Validation System\n\nEvery JamNights ticket contains a unique digital QR verification system. Once the QR code is scanned at the venue entrance, the ticket becomes invalid for further use. Duplicate entry attempts are automatically rejected, and screenshots or reused tickets are not accepted. This system helps ensure secure and fair access for all attendees.\n\n",
+        "metadata": {
+            "page_number": "2",
+            "topic": "Security",
+            "subtopic": "Ticket Validation"
+        },
+        "semantic_tags": [
+            "QR_validation",
+            "entry_control",
+            "fraud_prevention"
+        ]
+    },
+    {
+        "section_id": "sec_005",
+        "section_title": "Age Restrictions and Payment Information",
+        "content_id": "cnt_008",
+        "chunk_text": "Age Restriction Policy\n\nTo maintain a comfortable and mature environment, children below 8 years of age are not allowed to attend JamNights events. Anyone aged 8 years or above must purchase a valid ticket. Valid identification may be requested at the venue if necessary.\n\n",
+        "metadata": {
+            "page_number": "2",
+            "topic": "Attendance Policies",
+            "subtopic": "Age Restrictions"
+        },
+        "semantic_tags": [
+            "age_policy",
+            "entry_requirements"
+        ]
+    },
+    {
+        "section_id": "sec_005",
+        "section_title": "Age Restrictions and Payment Information",
+        "content_id": "cnt_009",
+        "chunk_text": "Supported Payment Methods\n\nJamNights currently accepts ticket payments through UPI-based payment methods. Users can complete transactions using Google Pay, PhonePe, Paytm, BHIM UPI, and other UPI-supported applications. Tickets are confirmed only after successful payment verification.\n\n",
+        "metadata": {
+            "page_number": "2",
+            "topic": "Payments",
+            "subtopic": "Transaction Methods"
+        },
+        "semantic_tags": [
+            "UPI_payments",
+            "digital_transactions",
+            "ticket_confirmation"
+        ]
+    },
+    {
+        "section_id": "sec_006",
+        "section_title": "Cancellation and Refund Policies",
+        "content_id": "cnt_010",
+        "chunk_text": "Refund Eligibility\n\nCustomers are eligible for a 100% refund if the ticket is cancelled at least 24 hours before the event start time. If a ticket is cancelled on the event day, only 50% of the ticket amount will be refunded. Refund processing may take several business days depending on the payment provider.\n\nPossible Questions:\n- Can I cancel my ticket?\n- Will I get refund?\n- Refund available?\n- Can I get my money back?\n- Cancellation policy?\n- What happens if I cancel?\n",
+        "metadata": {
+            "page_number": "3",
+            "topic": "Refunds",
+            "subtopic": "Cancellation Terms"
+        },
+        "semantic_tags": [
+            "refund_policy",
+            "ticket_cancellation",
+            "payment_processing"
+        ]
+    },
+    {
+        "section_id": "sec_006",
+        "section_title": "Cancellation and Refund Policies",
+        "content_id": "cnt_011",
+        "chunk_text": "Non-Refundable Cases\n\nRefunds are not provided for no-shows, late arrivals, attendees removed due to misconduct or policy violations, or duplicate and fraudulent bookings. These policies help maintain fairness and discourage misuse of the ticketing system.\n\n",
+        "metadata": {
+            "page_number": "3",
+            "topic": "Refunds",
+            "subtopic": "Exceptions"
+        },
+        "semantic_tags": [
+            "non_refundable",
+            "policy_violation",
+            "fraud_prevention"
+        ]
+    },
+    {
+        "section_id": "sec_007",
+        "section_title": "Venue Rules and Safety Guidelines",
+        "content_id": "cnt_012",
+        "chunk_text": "Prohibited Activities\n\nSmoking inside the venue is strictly prohibited during JamNights events. Alcohol consumption, illegal substances, harmful behavior, harassment, violence, and disturbances toward other attendees are not tolerated. These rules are designed to maintain a safe, welcoming, and stress-free atmosphere focused on music and community interaction.\n\n",
+        "metadata": {
+            "page_number": "3",
+            "topic": "Venue Rules",
+            "subtopic": "Restricted Activities"
+        },
+        "semantic_tags": [
+            "venue_policy",
+            "safe_environment",
+            "community_guidelines"
+        ]
+    },
+    {
+        "section_id": "sec_007",
+        "section_title": "Venue Rules and Safety Guidelines",
+        "content_id": "cnt_013",
+        "chunk_text": "Intoxication and Misconduct Policy\n\nAny attendee found intoxicated or behaving irresponsibly under the influence of alcohol or substances will be immediately removed from the venue. Such attendees will not receive refunds and may be restricted from attending future JamNights events. The policy exists to protect attendee safety and preserve the welcoming atmosphere of the community.\n\n",
+        "metadata": {
+            "page_number": "3",
+            "topic": "Safety Enforcement",
+            "subtopic": "Substance and Conduct Policy"
+        },
+        "semantic_tags": [
+            "intoxication_policy",
+            "misconduct",
+            "event_safety"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_014",
+        "chunk_text": "Do you currently have event data?\n\nYes, JamNights currently maintains updated event-related information including schedules, venue details, ticketing information, policies, FAQs, and attendee experience data for chatbot-based assistance.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Event Data"
+        },
+        "semantic_tags": [
+            "event_data",
+            "chatbot_support",
+            "information_access"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_015",
+        "chunk_text": "Can attendees sing on stage?\n\nYes, attendees are encouraged to participate and sing on stage during JamNights sessions. The event is designed as an open and welcoming community experience where anyone can enjoy music and express themselves.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Participation"
+        },
+        "semantic_tags": [
+            "audience_participation",
+            "open_stage",
+            "community_music"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_016",
+        "chunk_text": "Is parking available at the venue?\n\nYes, parking facilities are available near the JamNights venue for attendees. Guests are advised to arrive early for better parking convenience during busy sessions.\n\nPossible Questions:\n- Is parking available?\n- Can I park my bike?\n- Car parking available?\n- Parking facility unda?\n- Where can I park?\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Venue Facilities"
+        },
+        "semantic_tags": [
+            "parking",
+            "venue_facilities",
+            "attendee_convenience"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_017",
+        "chunk_text": "Can couples attend the event?\n\nYes, couples are absolutely welcome at JamNights events. The event is designed for music lovers, friends, couples, and communities who enjoy live musical experiences together.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Audience Eligibility"
+        },
+        "semantic_tags": [
+            "couples",
+            "community_event",
+            "inclusive_environment"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_018",
+        "chunk_text": "What type of songs are usually played?\n\nJamNights sessions usually feature popular Telugu songs ranging from classic hits to modern favorites, along with well-known Hindi songs that audiences can sing along to and enjoy together.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Music Preferences"
+        },
+        "semantic_tags": [
+            "music_genres",
+            "telugu_music",
+            "hindi_music",
+            "sing_along"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_019",
+        "chunk_text": "Can attendees bring DSLR cameras?\n\nYes, attendees are allowed to bring DSLR cameras to capture memories and enjoy the experience. However, guests are expected to use cameras responsibly without disturbing performers or other attendees.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Photography Rules"
+        },
+        "semantic_tags": [
+            "DSLR",
+            "photography",
+            "venue_rules"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_020",
+        "chunk_text": "What is the overall vibe like at JamNights?\n\nThe overall vibe at JamNights is energetic, emotional, welcoming, and community-driven. Attendees can expect an amazing atmosphere filled with music, singing, audience interaction, and positive energy.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Atmosphere"
+        },
+        "semantic_tags": [
+            "event_vibe",
+            "music_community",
+            "audience_experience"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_021",
+        "chunk_text": "How many people usually attend JamNights events?\n\nJamNights events generally attract around 200 attendees depending on the venue capacity, artist lineup, and event popularity.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Attendance"
+        },
+        "semantic_tags": [
+            "attendance",
+            "crowd_size",
+            "event_capacity"
+        ]
+    },
+    {
+        "section_id": "sec_008",
+        "section_title": "Community FAQ and Audience Experience",
+        "content_id": "cnt_022",
+        "chunk_text": "Can beginners sing during the event?\n\nYes, absolutely. JamNights welcomes everyone, including beginners and first-time singers. The event focuses on participation, enjoyment, confidence, and community rather than professional performance standards.\n\n",
+        "metadata": {
+            "page_number": "4",
+            "topic": "FAQ",
+            "subtopic": "Beginner Participation"
+        },
+        "semantic_tags": [
+            "beginner_friendly",
+            "open_singing",
+            "inclusive_music"
+        ]
+    }
+]
