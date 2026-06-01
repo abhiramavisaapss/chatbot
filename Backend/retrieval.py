@@ -21,7 +21,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 print("Loading embedding model...")
 
-model = SentenceTransformer("BAAI/bge-m3")
+model = SentenceTransformer("all-MiniLM-L6-v2")
 
 print("Embedding model loaded!")
 
